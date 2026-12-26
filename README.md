@@ -1,2 +1,9 @@
-# Week6-DevOps-Lab
-My Week 6 GitHub practical
+# Week 6 DevOps Lab
+
+This is my first GitHub repository.
+
+I am learning:
+- GitHub
+- Version Control
+- Branching
+- Pull Requests
